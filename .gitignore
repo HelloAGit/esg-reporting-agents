@@ -1,0 +1,11 @@
+.env
+agent_config.yaml
+.venv/
+__pycache__/
+*.log
+*.pid
+.handoff-check.json
+
+.env.*
+!.env.example
+handoff-test-transcript.json
